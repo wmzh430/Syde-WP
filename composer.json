@@ -1,0 +1,13 @@
+{
+    "name": "codegear/wp-user-table",
+    "description": "Display WordPress users in a table.",
+    "type": "wordpress-plugin",
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "WpUserTable\\": "src/"
+        }
+    }
+}
